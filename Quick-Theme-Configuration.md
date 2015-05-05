@@ -32,7 +32,7 @@ Here's an example of a config.json file.
             }
         },
         "scripts" : {},
-	"nav_menus" : {
+        "nav_menus" : {
             "header" : "Header Menu",
             "footer" : "Footer Menu"
         },
