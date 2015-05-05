@@ -1,4 +1,4 @@
-The Basset theme includes a less compiler for on-the-fly preprocessesing. LESS stylesheets can be enqueued using the standard wp_enqueue_style() function or in the "styles" section of a config.json file.
+The Basset theme includes a less compiler for on-the-fly preprocessesing. LESS stylesheets can be enqueued using the standard wp_enqueue_style() function or in the "styles" section of a `config.json` file.
 
 Including a less stylesheet from a child theme using wp_enqueue_style()
 
