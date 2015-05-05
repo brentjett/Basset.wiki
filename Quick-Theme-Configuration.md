@@ -5,11 +5,11 @@ Here's an example of a config.json file.
         "theme_supports" : {
             "title_tag" : true,
             "html5" : [
-		"comment-list",
-		"comment-form",
-		"search-form",
-		"gallery",
-		"caption"
+                "comment-list",
+                "comment-form",
+                "search-form",
+                "gallery",
+                "caption"
             ],
             "automatic_feed_links" : true
     }
