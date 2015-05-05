@@ -12,7 +12,7 @@ Here's an example of a config.json file.
                 "caption"
             ],
             "automatic_feed_links" : true,
-            "post-formats" : [
+            "post_formats" : [
                 "status", 
                 "quote", 
                 "gallery", 
@@ -23,6 +23,13 @@ Here's an example of a config.json file.
                 "aside", 
                 "chat"
             ]
+        },
+        "styles" : {
+            "dashicons" : {},
+            "main" : {
+                "path" : "style.less"
+                "dependancies" : ["dashicons"]
+            }
         }
     }
 
