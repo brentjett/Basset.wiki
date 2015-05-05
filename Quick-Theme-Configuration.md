@@ -24,6 +24,7 @@ Here's an example of a config.json file.
                 "chat"
             ]
         },
+        "scripts" : {},
         "styles" : {
             "dashicons" : {},
             "main" : {
@@ -31,7 +32,6 @@ Here's an example of a config.json file.
                 "dependancies" : ["dashicons"]
             }
         },
-        "scripts" : {},
         "nav_menus" : {
             "header" : "Header Menu",
             "footer" : "Footer Menu"
