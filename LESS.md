@@ -3,9 +3,9 @@ The Basset theme includes a less compiler for on-the-fly compiling. LESS stylesh
 Including a less stylesheet from a child theme using wp_enqueue_style()
 
 ```php
-    add_action('wp_enqueue_scripts', function() {
-        wp_enqueue_style('child-theme', get_stylesheet_directory_uri() . '/style.less');
-    });
+add_action('wp_enqueue_scripts', function() {
+    wp_enqueue_style('child-theme', get_stylesheet_directory_uri() . '/style.less');
+});
 ```
 
 Including a stylesheet using config.json
