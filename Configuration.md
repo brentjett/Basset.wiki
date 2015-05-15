@@ -50,7 +50,7 @@ NOTE: values that might have a dash in the standard PHP call have been changed t
 
 ## Feature Roadmap
 The intention is to make almost all parts of regular theme configuration available from this syntax. Planned features include:
-- [x] Theme Support options (See [add_theme_support(https://codex.wordpress.org/Function_Reference/add_theme_support)]() )
+- [x] Theme Support options. See [add_theme_support()](https://codex.wordpress.org/Function_Reference/add_theme_support).
 - [x] Register & Enqueue Stylesheets
 - [x] Register & Enqueue Scripts
 - [x] Nav Menu Locations
