@@ -54,5 +54,4 @@ add_filter('less_vars', function($vars, $handle) {
 ## Register custom functions to the compiler
 Add wp-less reference here.
 
-See full less language documentation at [Lesscss.org](http://lesscss.org/features).
-See compiler documentation at [Leafo](http://leafo.net/lessphp/docs/).
+See full less language documentation at [Lesscss.org](http://lesscss.org/features). See compiler documentation at [Leafo](http://leafo.net/lessphp/docs/). The compiler was adapted to WordPress with the [wp-less project](https://github.com/sanchothefat/wp-less).
