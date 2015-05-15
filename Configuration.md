@@ -47,3 +47,16 @@ The basset theme offers the option to use JSON to configure your WordPress child
 }
 ```
 NOTE: values that might have a dash in the standard PHP call have been changed to underscores. Ex. <?php add_theme_support('title-tag') ?> becomes 'title_tag' in config.json.
+
+## Feature Roadmap
+The intention is to make almost all parts of regular theme configuration available from this syntax. Planned features include:
+- [x] Theme Support options (See [add_theme_support(https://codex.wordpress.org/Function_Reference/add_theme_support)]() )
+- [x] Register & Enqueue Stylesheets
+- [x] Register & Enqueue Scripts
+- [x] Nav Menu Locations
+- [x] Meta Tags - This means you don't need to override the head.php template part in order to add meta tags to the document <head>
+- [ ] Sidebar Loctions
+- [ ] Register Widget Classes
+- [ ] Register Custom Post Types
+- [ ] Register Custom Taxonomies
+- [ ] Customizer Fields, Settings, Sections, and Panels
