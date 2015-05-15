@@ -1,4 +1,3 @@
-## Configuration
 The basset theme offers the option to use JSON to configure your WordPress child theme rather than putting logical code into your functions.php file. By default, Basset looks for a file in the root of your child theme called config.json. The format of that file looks like this:
 
 ```json
