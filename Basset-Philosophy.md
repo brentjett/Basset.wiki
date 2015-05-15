@@ -1,5 +1,3 @@
-# Philosophy
-
 ## Don't write logic for configuration.
 So much of what WordPress requires you to do in PHP when you start a theme is simple configuration. This means you need a functions.php file for many things that are trivial and do not need the conditional logic that php provides. Basset adopts a config.json format that allows you to do most things you need to when configuring a theme without writing PHP code. See [configuration](https://github.com/brentjett/Basset/wiki/Configuration) for documentation on what can be declared in config.json.
 
