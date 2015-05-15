@@ -55,7 +55,7 @@ The intention is to make almost all parts of regular theme configuration availab
 - [x] Register & Enqueue Scripts
 - [x] Nav Menu Locations
 - [x] Meta Tags - This means you don't need to override the head.php template part in order to add meta tags to the document <head>
-- [ ] Sidebar Loctions
+- [ ] Sidebar Locations
 - [ ] Register Widget Classes
 - [ ] Register Custom Post Types
 - [ ] Register Custom Taxonomies
