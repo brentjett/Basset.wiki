@@ -18,3 +18,10 @@ Including a stylesheet using config.json
     }
 }
 ```
+
+## @todo sections
+* Adding variables with less_vars filter
+* Registering custom functions
+
+See full less language documentation at [Lesscss.org](http://lesscss.org/features).
+See compiler documentation at [Leafo](http://leafo.net/lessphp/docs/).
