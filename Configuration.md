@@ -57,6 +57,7 @@ The intention is to make almost all parts of regular theme configuration availab
 - [x] Meta Tags - This means you don't need to override the head.php template part in order to add meta tags to the document <head>
 - [ ] Sidebar Locations
 - [ ] Register Widget Classes
+- [ ] Register Custom Image Sizes
 - [ ] Register Custom Post Types
 - [ ] Register Custom Taxonomies
 - [ ] Customizer Fields, Settings, Sections, and Panels
